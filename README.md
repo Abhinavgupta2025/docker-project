@@ -47,3 +47,5 @@ docker ps
 ### 📋 Docker PS Output
 
 ![Docker PS](screenshots/docker-ps.png)
+
+![Docker Running](screenshots/working.png)
