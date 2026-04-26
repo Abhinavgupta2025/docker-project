@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Priyanshu Sharma — Cybersecurity Researcher & Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Priyanshu Sharma — Cybersecurity Researcher and Software Developer." />
+    <meta name="keywords" content="Priyanshu Sharma, Cybersecurity, Software Developer, Portfolio" />
+    <meta name="author" content="Priyanshu Sharma" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Priyanshu Sharma — Cybersecurity Researcher & Software Developer" />
+    <meta property="og:description"
+        content="Cloud and DevOps-focused Software Engineer specializing in AWS, Azure, CI/CD, and Infrastructure as Code." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://Priyanshu10s.github.io/portfolio/" />
+    <meta property="og:image" content="https://Priyanshu10s.github.io/portfolio/" />
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-inner">
+            <a href="#hero" class="navbar-logo">PS</a>
+            <ul class="navbar-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="navbar-actions">
+                <a href="https://docs.google.com/document/d/1LzAKqLkLiCC96B7iIoEtk6hKx4hEULK3/export?format=pdf"
+                    target="_blank" rel="noopener noreferrer" class="nav-resume">Resume ↓</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5" />
+                        <line x1="12" y1="1" x2="12" y2="3" />
+                        <line x1="12" y1="21" x2="12" y2="23" />
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                        <line x1="1" y1="12" x2="3" y2="12" />
+                        <line x1="21" y1="12" x2="23" y2="12" />
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                    </svg>
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                    </svg>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-content">
+            <p class="hero-greeting animate-in">Hello, I'm</p>
+            <h1 class="hero-name animate-in delay-1">Priyanshu Sharma</h1>
+            <p class="hero-title animate-in delay-2">Cybersecurity Researcher &amp; Software Developer</p>
+            <p class="hero-tagline animate-in delay-3">Passionate about building secure systems and optimized software
+                solutions.</p>
+            <div class="hero-cta animate-in delay-4">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                <a href="https://docs.google.com/document/d/1LzAKqLkLiCC96B7iIoEtk6hKx4hEULK3/export?format=pdf"
+                    target="_blank" rel="noopener noreferrer" class="btn btn-download">Download CV</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator animate-in delay-5">
+            <div class="scroll-arrow">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="7 13 12 18 17 13" />
+                    <polyline points="7 6 12 11 17 6" />
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="image-inner-border">
+                        <img src="profile.jpg" alt="Priyanshu Sharma" class="profile-img">
+                    </div>
+                </div>
+
+                <div class="about-text-container reveal-right">
+                    <div class="about-text">
+                        <p>Cybersecurity Researcher and Software Developer with hands-on experience architecting web
+                            applications, tracking real-time systems, and analyzing security events.</p>
+                        <p>Proficient in data handling logic, Python aggregation tools, and implementing lightweight SIEM
+                            systems. Experienced with <strong>Wireshark</strong>, <strong>Nmap</strong>, and <strong>Burp
+                                Suite</strong> for security, and <strong>AWS</strong> for cloud infrastructure.</p>
+                        <p>Passionate about boosting discovery speed, reducing latency, and delivering secure,
+                            cross-platform solutions.</p>
+                    </div>
+                    <div class="about-highlights">
+                        <div class="highlight-card">
+                            <span class="highlight-number">3</span>
+                            <span class="highlight-label">Top Certifications</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-number">6+</span>
+                            <span class="highlight-label">Security Tools</span>
+                        </div>
+                        <div class="highlight-card">
+                            <span class="highlight-number">3</span>
+                            <span class="highlight-label">Major Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section class="section section-alt" id="education">
+        <div class="container">
+            <h2 class="section-title reveal">Education</h2>
+            <div class="education-card reveal-scale">
+                <div class="edu-header">
+                    <div>
+                        <h3 class="edu-degree">Bachelor of Technology in Computer Science and Engineering</h3>
+                        <p class="edu-school">Lovely Professional University — Phagwara, Punjab</p>
+                    </div>
+                    <div class="edu-meta">
+                        <span class="edu-date">Aug 2023 – July 2027</span>
+                        <span class="edu-gpa">CGPA: 6.38</span>
+                    </div>
+                </div>
+                <div class="edu-details">
+                    <p class="edu-minor"><strong>Prior Schooling:</strong> Jai Public School, Kota</p>
+                    <div class="edu-coursework">
+                        <h4>Scores</h4>
+                        <div class="coursework-list">
+                            <span class="coursework-item">Intermediate <em>(78.20%)</em></span>
+                            <span class="coursework-item">Matriculation <em>(62.80%)</em></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category reveal">
+                    <h3 class="skill-category-title">Languages</h3>
+                    <div class="skill-chips">
+                        <span class="chip">C++</span>
+                        <span class="chip">Python</span>
+                        <span class="chip">HTML</span>
+                        <span class="chip">CSS</span>
+                        <span class="chip">JavaScript</span>
+                        <span class="chip">Java</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3 class="skill-category-title">Security Stack</h3>
+                    <div class="skill-chips">
+                        <span class="chip">Wireshark</span>
+                        <span class="chip">Nmap</span>
+                        <span class="chip">Nessus</span>
+                        <span class="chip">Burp Suite</span>
+                        <span class="chip">Hydra</span>
+                        <span class="chip">SIEM</span>
+                    </div>
+                </div>
+                <div class="skill-category reveal">
+                    <h3 class="skill-category-title">Cloud & OS</h3>
+                    <div class="skill-chips">
+                        <span class="chip">Linux</span>
+                        <span class="chip">Ubuntu</span>
+                        <span class="chip">Parrot OS</span>
+                        <span class="chip">AWS</span>
+                    </div>
+                </div>
+            </div>
+            <div class="currently-learning reveal">
+                <h3 class="learning-title">Currently Learning</h3>
+                <div class="learning-chips">
+                    <span class="chip chip-learning">Advanced Penetration Testing</span>
+                    <span class="chip chip-learning">Threat Hunting</span>
+                    <span class="chip chip-learning">Cloud Security</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section class="section section-alt" id="experience">
+        <div class="container">
+            <h2 class="section-title reveal">Experience</h2>
+            <div class="timeline reveal">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <div>
+                                <h3 class="timeline-role">Product Price Comparison Lead (Internship)</h3>
+                                <p class="timeline-company">Infosys</p>
+                            </div>
+                            <div class="timeline-meta">
+                                <span class="timeline-date">Dec 2025 – Present</span>
+                                <span class="timeline-location">Remote</span>
+                            </div>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Architected a web application for cross-platform price comparisons and optimized data
+                                handling logic.</li>
+                            <li>Boosted price discovery speed by 25% and reduced decision-making time by 40% through
+                                efficient algorithm design.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Web Architecture</span>
+                            <span class="tag">Data Handling</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title reveal">Projects</h2>
+            <div class="projects-carousel" id="projectsCarousel">
+                <button class="carousel-arrow carousel-arrow-left" id="carouselPrev" aria-label="Previous project">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                </button>
+                <div class="carousel-viewport">
+                    <div class="carousel-track" id="carouselTrack">
+                        <article class="project-card carousel-slide">
+                            <div class="project-card-header">
+                                <div class="project-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                                        <line x1="8" y1="21" x2="16" y2="21" />
+                                        <line x1="12" y1="17" x2="12" y2="21" />
+                                    </svg>
+                                </div>
+                                <span class="project-date">Recent</span>
+                            </div>
+                            <h3 class="project-title">PriceCom</h3>
+                            <p class="project-desc">Python-based web aggregation tool for cross-platform price
+                                comparisons.</p>
+                            <ul class="project-bullets">
+                                <li><strong>Highlight:</strong> Boosted price discovery speed by 25%.</li>
+                                <li>Reduced decision-making time by 40%.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Web Aggregation</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card carousel-slide">
+                            <div class="project-card-header">
+                                <div class="project-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                        <path d="M2 17l10 5 10-5" />
+                                        <path d="M2 12l10 5 10-5" />
+                                    </svg>
+                                </div>
+                                <span class="project-date">Recent</span>
+                            </div>
+                            <h3 class="project-title">BiTracer v1.3</h3>
+                            <p class="project-desc">Real-time Bitcoin tracking system for automated data analysis.</p>
+                            <ul class="project-bullets">
+                                <li><strong>Highlight:</strong> Accelerated data analysis by 30%.</li>
+                                <li>Reduced latency by 20% compared to previous solutions.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Real-time Data</span>
+                                <span class="tag">Crypto Tracking</span>
+                            </div>
+                        </article>
+
+                        <article class="project-card carousel-slide">
+                            <div class="project-card-header">
+                                <div class="project-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                                    </svg>
+                                </div>
+                                <span class="project-date">Recent</span>
+                            </div>
+                            <h3 class="project-title">FacSiem</h3>
+                            <p class="project-desc">Lightweight Python-based SIEM system for fast incident response.</p>
+                            <ul class="project-bullets">
+                                <li><strong>Highlight:</strong> Processes 500+ security events per minute.</li>
+                                <li>Achieved 25% faster incident response times.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">SIEM</span>
+                                <span class="tag">Security</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <button class="carousel-arrow carousel-arrow-right" id="carouselNext" aria-label="Next project">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6" />
+                    </svg>
+                </button>
+            </div>
+            <div class="carousel-dots" id="carouselDots">
+                <button class="carousel-dot active" aria-label="Project 1"></button>
+                <button class="carousel-dot" aria-label="Project 2"></button>
+                <button class="carousel-dot" aria-label="Project 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CERTIFICATIONS ========== -->
+    <section class="section section-alt" id="certifications">
+        <div class="container">
+            <h2 class="section-title reveal">Certifications</h2>
+            <div class="certs-grid">
+                <div class="cert-card cert-link reveal"
+                    style="padding: 24px; text-decoration: none; color: inherit; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;">
+                    <div class="cert-badge"
+                        style="display:inline-block; padding:4px 8px; border-radius:4px; font-size:12px; font-weight:bold; margin-bottom:12px; background:rgba(0,188,212,0.1); color:#00bcd4;">
+                        CISCO</div>
+                    <div class="cert-info">
+                        <h3 class="cert-name" style="font-size: 1.1rem; margin-bottom: 4px;">Networking Basics</h3>
+                        <p class="cert-issuer" style="color: #999; font-size: 0.9rem;">CISCO</p>
+                    </div>
+                </div>
+                <div class="cert-card cert-link reveal"
+                    style="padding: 24px; text-decoration: none; color: inherit; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;">
+                    <div class="cert-badge"
+                        style="display:inline-block; padding:4px 8px; border-radius:4px; font-size:12px; font-weight:bold; margin-bottom:12px; background:rgba(33,150,243,0.1); color:#2196f3;">
+                        Infosys</div>
+                    <div class="cert-info">
+                        <h3 class="cert-name" style="font-size: 1.1rem; margin-bottom: 4px;">CompTIA Network+</h3>
+                        <p class="cert-issuer" style="color: #999; font-size: 0.9rem;">Infosys</p>
+                    </div>
+                </div>
+                <div class="cert-card cert-link reveal"
+                    style="padding: 24px; text-decoration: none; color: inherit; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 12px;">
+                    <div class="cert-badge oracle"
+                        style="display:inline-block; padding:4px 8px; border-radius:4px; font-size:12px; font-weight:bold; margin-bottom:12px; background:rgba(248,0,0,0.1); color:#f80000;">
+                        Oracle</div>
+                    <div class="cert-info">
+                        <h3 class="cert-name" style="font-size: 1.1rem; margin-bottom: 4px;">Oracle Certified Foundation
+                            Associate</h3>
+                        <p class="cert-issuer" style="color: #999; font-size: 0.9rem;">Oracle</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title reveal">Get in Touch</h2>
+            <p class="contact-subtitle reveal">I'm always open to discussing cybersecurity, software development, or new
+                opportunities.</p>
+            <div class="contact-grid reveal">
+
+                <a href="mailto:priyanshusharna37@gmail.com" class="contact-card" id="emailCard">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <span class="contact-label">Email</span>
+                    <span class="contact-value">priyanshusharna37@gmail.com</span>
+                </a>
+
+                <a href="https://linkedin.com/in/Priyanshu10s" target="_blank" rel="noopener noreferrer"
+                    class="contact-card">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </div>
+                    <span class="contact-label">LinkedIn</span>
+                    <span class="contact-value">linkedin.com/in/Priyanshu10s</span>
+                </a>
+
+                <a href="https://github.com/Priyanshu10s" target="_blank" rel="noopener noreferrer"
+                    class="contact-card">
+                    <div class="contact-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                        </svg>
+                    </div>
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value">github.com/Priyanshu10s</span>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Priyanshu Sharma. Built with purpose.</p>
+        </div>
+    </footer>
+
+    <!-- Toast for copy -->
+    <div class="toast" id="toast">Email copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
